@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>QUIZ SONY — PRESS START</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- TELA 1 - START -->
+  <section id="start-screen" class="screen">
+    <div class="center-box">
+      <h1>QUIZ SONY</h1>
+      <button id="startBtn" class="btn start">▶ PRESS START</button>
+    </div>
+  </section>
+
+  <!-- TELA 2 - REGRAS -->
+  <section id="rules-screen" class="screen hidden">
+    <div class="center-box">
+      <h2>REGRAS</h2>
+      <p>⚠ SEM USAR I.A</p>
+      <p>⚠ NÃO FECHAR A TELA</p>
+      <p>⚠ RESPEITO A TODOS</p>
+      <button id="goQuizBtn" class="btn">COMEÇAR ▶</button>
+    </div>
+  </section>
+
+  <!-- TELA 3 - QUIZ -->
+  <section id="quiz-screen" class="hidden">
+    <div class="card">
+
+      <div class="title-bar">QUIZ SONY</div>
+      <div id="quiz-area"></div>
+
+      <div class="controls">
+        <button id="prevBtn" class="btn secondary">◀ VOLTAR</button>
+        <button id="nextBtn" class="btn">PRÓXIMA ▶</button>
+      </div>
+
+      <div class="score-area">
+        Questão <span id="qNumber">0</span>/<span id="qTotal">0</span> — Pontos: <span id="score">0</span>
+      </div>
+
+      <div id="final-screen" class="hidden">
+        <h2>Resultado Final</h2>
+        <p id="final-text"></p>
+        <p>Pontos: <strong id="final-score"></strong></p>
+        <button id="restartBtn" class="btn">REINICIAR</button>
+      </div>
+
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
